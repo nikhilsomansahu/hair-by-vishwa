@@ -1,0 +1,6 @@
+# Robots.txt for Hair by Vishwa Unisex Salon
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://hairbyvishwa.in/sitemap.xml
